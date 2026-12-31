@@ -1,0 +1,16 @@
+{
+  "name": "Squishy Pals",
+  "short_name": "Squishy Pals",
+  "description": "A cosy sandbox game with five round plush pals.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f59bb8",
+  "theme_color": "#465268",
+  "categories": ["games", "kids"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
